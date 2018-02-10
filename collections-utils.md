@@ -19,3 +19,12 @@ Static utility methods used for java collections
         List of consecutive subLists composed from a split of inputList using subListMaxSize parameter.
       Throws:
         java.lang.IllegalArgumentException - if inputList is null or if subListMaxSize is negative or 0.
+
+<b>2- How to use:</b>
+Git Clone repository: https://github.com/srouabeh-ext/collections-utils.git
+Add pom dependency:
+<dependency>
+	<groupId>com.application.commons</groupId>
+	<artifactId>collections-utils</artifactId>
+	<version>0.0.1</version>
+</dependency>
