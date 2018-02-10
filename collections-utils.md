@@ -20,3 +20,8 @@ Static utility methods used for java collections
       Throws:
         java.lang.IllegalArgumentException - if inputList is null or if subListMaxSize is negative or 0.
 
+Benchmarks Unit Test For ListUtils#partition method with ArrayList, Vector and LinkedList instances:
+
+test_bench_partition_array_list    Average Time(s): 0,1
+test_bench_partition_linked_list   Average Time(s): 0,1
+test_bench_partition_vector        Average Tile(s): 0,12
