@@ -26,8 +26,6 @@ Git Clone repository: https://github.com/srouabeh-ext/collections-utils.git
 <br>
 Add pom dependency:
 <br>
-<dependency>
-	<groupId>com.application.commons</groupId>
-	<artifactId>collections-utils</artifactId>
-	<version>0.0.1</version>
-</dependency>
+	-   dependency: com.application.commons<br>
+	-   artifactId: collections-utils<br>
+	-   version: 0.0.1
