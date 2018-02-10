@@ -21,8 +21,11 @@ Static utility methods used for java collections
         java.lang.IllegalArgumentException - if inputList is null or if subListMaxSize is negative or 0.
 
 <b>2- How to use:</b>
+<br>
 Git Clone repository: https://github.com/srouabeh-ext/collections-utils.git
+<br>
 Add pom dependency:
+<br>
 <dependency>
 	<groupId>com.application.commons</groupId>
 	<artifactId>collections-utils</artifactId>
