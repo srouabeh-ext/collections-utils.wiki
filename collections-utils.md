@@ -6,9 +6,9 @@ Static utility methods used for java collections
                                                               int subListMaxSize)
       Partition the List inputList into subLists using the subListMaxSize parameter.
       <br><br>For example:
-       <br>partitioning [1, 2, 3, 4, 5] with a subListMaxSize of 1 will return [[1], [2], [3], [4], [5]].
-       <br>partitioning [1, 2, 3, 4, 5] with a subListMaxSize of 2 will return [[1, 2], [3, 4], [5]].
-       <br>partitioning [1, 2, 3, 4, 5] with a subListMaxSize of 3 will return [[1, 2, 3], [4, 5]].
+       <br>partitioning [1, 2, 3, 4, 5] with a subListMaxSize of 1 will return a list of [1], [2], [3], [4], [5].
+       <br>partitioning [1, 2, 3, 4, 5] with a subListMaxSize of 2 will return a list of [1, 2], [3, 4], [5].
+       <br>partitioning [1, 2, 3, 4, 5] with a subListMaxSize of 3 will return a list of [1, 2, 3], [4, 5].
 
       Type Parameters:
         T - The object type.
