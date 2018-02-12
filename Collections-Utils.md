@@ -4,7 +4,7 @@ Static utility methods used for java collections
 
   public static <T> java.util.List<java.util.List<T>> partition(java.util.List<T> inputList,
                                                               int subListMaxSize)
-      Partition the List inputList into subLists using the subListMaxSize parameter.
+      Partition the List inputList into consecutive subLists using the subListMaxSize parameter.
       <br><br>For example:
        <br>partitioning [1, 2, 3, 4, 5] with a subListMaxSize of 1 will return a list of [1], [2], [3], [4], [5].
        <br>partitioning [1, 2, 3, 4, 5] with a subListMaxSize of 2 will return a list of [1, 2], [3, 4], [5].
